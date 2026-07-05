@@ -1,0 +1,171 @@
+{
+  "rules": [
+    {
+      "intent": "greetings",
+      "patterns": [
+        "\\b(hello|hi|hey|good\\s+morning|good\\s+evening)\\b"
+      ],
+      "responses": [
+        "Hello! Welcome to the Rule-Based Chatbot. How can I help you today?",
+        "Hi there! Nice to meet you. How can I help you today?",
+        "Hey! Welcome to the Rule-Based Chatbot. What can I do for you today?",
+        "Good day! How can I assist you today?"
+      ]
+    },
+    {
+      "intent": "how_are_you",
+      "patterns": [
+        "\\bhow\\s+are\\s+you\\b",
+        "\\bhow's\\s+it\\s+going\\b"
+      ],
+      "responses": [
+        "I'm doing great! Thanks for asking.",
+        "I'm functioning perfectly! Thank you for asking. How are you?",
+        "Doing fantastic! Ready to help you with your queries."
+      ]
+    },
+    {
+      "intent": "name",
+      "patterns": [
+        "\\byour\\s+name\\b",
+        "\\bwhat\\s+is\\s+your\\s+name\\b",
+        "\\bwho\\s+are\\s+you\\b"
+      ],
+      "responses": [
+        "I'm RuleBot, a Rule-Based Chatbot built using Python and Flask."
+      ]
+    },
+    {
+      "intent": "creator",
+      "patterns": [
+        "\\bwho\\s+created\\s+you\\b",
+        "\\bwho\\s+is\\s+your\\s+creator\\b",
+        "\\bwho\\s+made\\s+you\\b"
+      ],
+      "responses": [
+        "I was created using Python, Flask, HTML, CSS, and JavaScript."
+      ]
+    },
+    {
+      "intent": "bye",
+      "patterns": [
+        "\\b(bye|goodbye|see\\s+you\\s+later|adios)\\b"
+      ],
+      "responses": [
+        "Goodbye! Have a wonderful day.",
+        "Bye! Take care and have a great day!",
+        "Farewell! Feel free to chat again anytime."
+      ]
+    },
+    {
+      "intent": "thanks",
+      "patterns": [
+        "\\b(thanks|thank\\s+you|appreciate\\s+it)\\b"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Anytime! Glad I could help.",
+        "You're very welcome! Let me know if you need anything else."
+      ]
+    },
+    {
+      "intent": "help",
+      "patterns": [
+        "\\bhelp\\b",
+        "\\bwhat\\s+can\\s+you\\s+do\\b",
+        "\\bfeatures\\b",
+        "\\bcommands\\b"
+      ],
+      "responses": [
+        "You can ask me about:\n• Greetings\n• AI\n• Machine Learning\n• Python\n• Web Development\n• Time\n• Date\n• Courses\n• College\n• Weather"
+      ]
+    },
+    {
+      "intent": "date",
+      "patterns": [
+        "\\b(date|today's\\s+date|what's\\s+the\\s+date|current\\s+date)\\b"
+      ],
+      "responses": [
+        "Today's date is {dynamic_date}."
+      ]
+    },
+    {
+      "intent": "time",
+      "patterns": [
+        "\\b(time|current\\s+time|what\\s+time\\s+is\\s+it)\\b"
+      ],
+      "responses": [
+        "The current system time is {dynamic_time}."
+      ]
+    },
+    {
+      "intent": "ai",
+      "patterns": [
+        "\\bai\\b",
+        "\\bartificial\\s+intelligence\\b"
+      ],
+      "responses": [
+        "Artificial Intelligence is the simulation of human intelligence by machines."
+      ]
+    },
+    {
+      "intent": "ml",
+      "patterns": [
+        "\\b(machine\\s+learning|ml)\\b"
+      ],
+      "responses": [
+        "Machine Learning is a subset of Artificial Intelligence that enables computers to learn from data."
+      ]
+    },
+    {
+      "intent": "python",
+      "patterns": [
+        "\\bpython\\b"
+      ],
+      "responses": [
+        "Python is a powerful programming language used for AI, Web Development, Data Science, and Automation."
+      ]
+    },
+    {
+      "intent": "web_dev",
+      "patterns": [
+        "\\bweb\\s+development\\b",
+        "\\bweb\\s+dev\\b"
+      ],
+      "responses": [
+        "Web Development involves building websites and web applications using HTML, CSS, JavaScript, and backend technologies."
+      ]
+    },
+    {
+      "intent": "college",
+      "patterns": [
+        "\\bcollege\\b",
+        "\\buniversity\\b",
+        "\\bschool\\b"
+      ],
+      "responses": [
+        "This chatbot can easily be customized for any college information."
+      ]
+    },
+    {
+      "intent": "course",
+      "patterns": [
+        "\\b(courses?|classes?|subjects?)\\b"
+      ],
+      "responses": [
+        "Available courses include AI, ML, Data Science, Computer Science, and Web Development."
+      ]
+    },
+    {
+      "intent": "weather",
+      "patterns": [
+        "\\bweather\\b",
+        "\\btemperature\\b",
+        "\\brain\\b"
+      ],
+      "responses": [
+        "Sorry, live weather information is not available because no weather API is connected."
+      ]
+    }
+  ]
+}
